@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "/Users/shashipreetham.t/diabetes-prediction/backend/frontend",
+  "configFile": null,
+  "mode": "development",
+  "pid": 39979,
+  "startTime": "darwin:Mon Dec 14 09:37:18 2026",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
