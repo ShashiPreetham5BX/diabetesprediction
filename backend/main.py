@@ -54,19 +54,17 @@ def predict(patient: Patient):
         "HbA1c_level",
         "blood_glucose_level"
     ])
+    data = data[scaler.feature_names_in_]
 
     scaled_data = scaler.transform(data)
     prediction = model.predict(scaled_data)[0]
 
-    if patient.hba1c >= 6.5:
-        result = "Diabetic range"
+    labels = {
+    0: "Non-diabetic",
+    1: "Diabetic"
+}
 
-    elif patient.hba1c >= 5.7:
-        result = "Pre-diabetic range"
-
-    else:
-        result = "Non-diabetic range"
-
+    result = labels[prediction]
     record = {
     "session_id": str(patient.session_id),
     "age": patient.age,
